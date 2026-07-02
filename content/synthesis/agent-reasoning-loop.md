@@ -15,16 +15,26 @@ scratch. This is the operational core of the thesis for agents.
 1. **Parse the current context.** Build a structured description of the situation.
 2. **Retrieve relevant [[decision-record|decision records]].** From the wiki / store — or,
    for the highest-value holdings, preloaded into `AGENTS.md` so they are in context by
-   default rather than conditional on a successful search. See [[holding-activation]].
+   default rather than conditional on a successful search. `AGENTS.md` usually also carries the
+   org's codified **policies and standards**, so the agent reasons over both layers — standing
+   rules *and* retrieved precedent — not decision records alone. See [[holding-activation]] and
+   [[policy-vs-directive]].
 3. **Extract their [[holding|holdings]].**
 4. **Evaluate applicability conditions** via [[context-matching]].
-5. **Apply matching holdings** — [[following]] them — and **record the citation** so the new
-   decision links back to the holdings it relied on (or narrowed via [[distinguishing]]).
-6. **Derive a new decision only when** no holding applies, or an existing holding must
-   be [[overruling|overruled]]. This authoring step — generating a decision from its
-   context — is itself an open capability: see [[dhar-can-llms-generate-add-2024]]. When the
-   miss is on a novel, consequential question, the agent should also **prompt to record it**
-   — turning the gap into a new decision record. See [[coverage-gap-prompt]].
+5. **Apply matching holdings autonomously.** When a ratified holding fits, the agent
+   [[following|follows]] it and **cites** it — no human gate, because applying already-ratified
+   precedent is exactly what the agent is trusted to do. A routine following needs only a
+   citation, not a new record.
+6. **When no holding fits — or one must be set aside or retired — propose, don't rule.**
+   Deriving a new decision, [[distinguishing|distinguishing]] a holding with a recorded
+   carve-out, or [[overruling|overruling]] a stale one all *mint or change precedent*, so the
+   agent produces a **proposal** and routes it to human ratification
+   ([[escalation-and-oversight]]) instead of writing it into force. The proposal may be
+   drafted by the agent, a human, or both; it carries no authority until reviewers approve it
+   — at which point it is [[binding-vs-persuasive-precedent|binding]] rather than merely
+   persuasive. Generating that draft from context is itself an open capability
+   ([[dhar-can-llms-generate-add-2024]]); on a novel, consequential miss the agent should
+   **prompt to record it** ([[coverage-gap-prompt]]).
 
 ## What it buys
 

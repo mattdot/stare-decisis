@@ -104,11 +104,13 @@ the [[index|thesis]]. Each should grow into its own analysis (and pull in
   it decides, so the precedent space is sparse and the agent free-reasons in the gaps.
   Recording more is the only way to fill it — in tension with [[decision-triage]].
 - The borrowed authority is weaker than the borrowed structure. The closest legal analogue
-  to a [[decision-record]] is the **judicial opinion**, not the case — and on authorship the
-  two match (a judge writes the opinion, an engineer writes the record). What does *not*
-  transfer is the judge's **neutrality**, the **adversarial** argument that precedes the
-  ruling, and **appeal**. An engineering holding is self-asserted by a stakeholder; how much
-  weight it can claim without those checks is open. A *partial* mitigation:
+  to a [[decision-record]] is the **judicial opinion**, not the case — and *authorship* is not
+  where the two differ (a judge writes the opinion; an engineer, an agent, or both draft the
+  record). Authority comes not from who drafts either one but from **ratification** — the
+  court's for an opinion, the reviewers' for a record. What does *not* transfer is the
+  ratifier's **neutrality**, the **adversarial** argument that precedes the ruling, and
+  **appeal**: a record is ratified by non-neutral colleagues with no appellate check, so how
+  much weight it can claim is open. A *partial* mitigation:
   [[holbreich-adr-method-2025|Holbreich's]] **Advice Process** (Harmel-Law) makes consulting
   the affected and the expert — including dissenters — mandatory and recorded, reintroducing
   non-binding adversarial input without consensus or veto. It narrows the gap; it adds no
