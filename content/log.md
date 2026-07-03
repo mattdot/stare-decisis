@@ -201,3 +201,24 @@ starts with a consistent prefix so the log stays greppable
   [[dhar-can-llms-generate-add-2024]]; removed the MURP entry from the [[catalog]].
 - Deleted `content/concepts/machine-usable-reasoning-primitive.md`. No sources lost (its
   Karpathy and Dhar citations were already on holding).
+
+## [2026-07-01] revise | Authority = ratification; agents propose, humans decide
+
+- Prompted by an external PR-style critique (statutes + case law; "humans create precedent").
+  Adopted the sharper axis: **propose → ratify**, not human-vs-agent authorship. A proposal
+  may be drafted by a human, an agent, or both; it becomes precedent only when reviewers
+  **ratify** it. Authority comes from ratification, not authorship.
+- Reframed [[index]]'s "Authority is self-asserted" limit → "authority comes from
+  ratification, not authorship" (residual limit kept: reviewers aren't neutral, no appeal).
+- [[agent-reasoning-loop]] + [[index]] "How agents apply it": *apply/follow* stays autonomous;
+  minting, [[distinguishing|distinguishing]], or [[overruling|overruling]] a holding becomes a
+  **proposal routed to human ratification**. Worked-example step 5 now proposes-then-ratifies.
+- [[escalation-and-oversight]]: added a fourth escalation trigger — **minting or changing
+  precedent** (even inside covered space) — gated on human ratification.
+- Reconciled the old "self-asserted / authorship matches" wording in [[decision-record]],
+  [[open-questions]], [[validating-holdings-with-agents]], and [[holbreich-adr-method-2025]]
+  to the ratified-but-not-neutral framing. No new pages; catalog unchanged.
+- Codification + precedent: made explicit that agents don't reason from decision records
+  alone — `AGENTS.md` also carries the org's codified **policies and standards**, and the
+  precedent/holdings layer sits *beside* that codified layer. Added to [[index]] ("How agents
+  apply it"), [[holding-activation]], and [[agent-reasoning-loop]] step 2.

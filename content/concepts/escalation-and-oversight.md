@@ -16,8 +16,8 @@ governs the space they do not.
 ## Why it matters
 
 The thesis lets an agent decide autonomously *where a [[holding]] applies*. That immediately
-raises the question it cannot answer from precedent alone: **what happens everywhere else?**
-Three cases force a human:
+raises the question it cannot answer from precedent alone: **what happens everywhere else —
+and who gets to change the rules themselves?** Four cases force a human:
 
 - **No coverage.** Retrieval comes back empty on a novel, consequential question
   ([[precedent-coverage]]). The agent has no vetted rule to anchor to, so free-reasoning
@@ -31,6 +31,13 @@ Three cases force a human:
 - **High stakes.** Some decisions are consequential enough that they warrant a human
   regardless of confidence — the capture-time analogue of [[decision-triage]] applied to
   *who decides*, not just *whether to record*.
+- **Minting or changing precedent.** Even inside covered space, *creating* a new rule,
+  [[distinguishing|carving out]] an existing one, or [[overruling|retiring]] one is not an
+  application — it establishes precedent, and precedent draws its authority from human
+  **ratification**, not from the drafter. The agent may *propose* the new or amended rule but
+  routes it to a reviewer to ratify; approval is what turns a persuasive draft into a
+  [[binding-vs-persuasive-precedent|binding]] holding. *Applying* an already-ratified holding
+  stays autonomous — this gate is only for changing the body of rules, not for using it.
 
 Escalation is therefore the safety complement to autonomy: precedent says where the agent
 *may* act alone; escalation says where it *must not*.

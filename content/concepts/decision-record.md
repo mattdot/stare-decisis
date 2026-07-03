@@ -14,11 +14,13 @@ opinion** — the reasoned writeup a [[holding]] is extracted from — rather th
 the written opinion. In this wiki the key claim is that a decision record should also carry
 a **[[holding]]** — the reusable rule the decision stands for.
 
-The analogy holds on authorship — a judge writes the opinion just as an engineer writes the
-record — but breaks on **process**: a judicial opinion comes from a neutral party after
-adversarial argument and is subject to appeal, whereas a decision record is authored by a
-stakeholder with no opposing party and no neutral review. That makes an engineering holding
-*self-asserted* where a judicial one is *contested and tested*. See [[open-questions]].
+The analogy breaks not on *authorship* but on where **authority** comes from. Who drafts a
+record — engineer, agent, or both — is not what gives it force: a decision record becomes the
+team's decision only when reviewers **ratify** it. What does not transfer from law is the
+court's **process** — a judicial opinion comes from a neutral party after adversarial argument
+and is subject to appeal, whereas a record is ratified by colleagues with no opposing party and
+no appellate check. That makes an engineering holding *ratified but not contested or tested*,
+where a judicial one is both. See [[open-questions]].
 
 ## Architecture is just one type of decision record
 

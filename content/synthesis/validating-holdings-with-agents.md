@@ -43,9 +43,10 @@ richer holding records that carry that context.
 ## Validating the holding itself, not just the code
 
 The checks above validate *compliance* — does the code honor the holding? A prior question is
-whether the holding was *sound when minted*, which is where the wiki's "authority is
-self-asserted" limit bites: an engineering holding has no neutral arbiter, no adversarial
-argument, and no appeal (see [[decision-record]], [[open-questions]]).
+whether the holding was *sound when minted*, which is where the wiki's limit on
+**ratified-but-not-neutral authority** bites: a holding's force comes from reviewers approving
+it, but those reviewers are no neutral arbiter, there is no adversarial argument, and there is
+no appeal (see [[decision-record]], [[open-questions]]).
 [[holbreich-adr-method-2025|Holbreich's]] account of Harmel-Law's **Advice Process** is a
 *partial* mitigation. Before deciding, the decider must consult everyone affected and those
 with expertise — deliberately including people who will **disagree** — and must record their

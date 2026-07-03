@@ -46,7 +46,7 @@ Two threads.
    it without its rationale is blind [[overruling]]. A recorded [[holding]] is precisely what
    prevents both — strong corroboration of the core thesis, now citable on the operations it
    names.
-2. **The Advice Process is a partial mitigation of the "authority is self-asserted" limit.**
+2. **The Advice Process is a partial mitigation of the ratified-but-not-neutral authority limit.**
    The wiki's standing caveat is that an engineering holding lacks the judge's neutrality,
    adversarial argument, and appeal (see [[decision-record]], [[open-questions]]). The Advice
    Process reintroduces *structured, non-binding adversarial input*: mandatory consultation of

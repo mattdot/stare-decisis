@@ -173,12 +173,14 @@ The thesis is easiest to see run through a single decision.
    is below the [[decision-triage|recording threshold]] — minting a decision record for every
    routine application would just flood the precedent base. The citation lives in the code,
    where the next reader is.
-5. **A departure does earn a record.** Another agent adds `/config/flags`, which returns a
-   small, bounded set. The holding is retrieved but **distinguished** — the "can grow
-   unbounded" condition fails — so offset pagination is chosen and the reason is *recorded*.
-   The holding is untouched. This is the asymmetry: a routine following needs only a code
-   citation, but setting a holding aside must be written down so the next decider sees the
-   carve-out. See [[following#citation-can-be-lighter-than-a-record|how heavy a following is]].
+5. **A departure is proposed, then ratified.** Another agent adds `/config/flags`, which
+   returns a small, bounded set. The holding is retrieved but looks like it should be
+   **distinguished** — the "can grow unbounded" condition fails — so the agent *proposes*
+   offset pagination with the reason written up and routes it to a reviewer, who **ratifies**
+   the carve-out ([[escalation-and-oversight]]). The holding is untouched. This is the
+   asymmetry: a routine following needs only a code citation, but setting a holding aside is a
+   change to the precedent base — it must be recorded and ratified so the next decider sees
+   the carve-out. See [[following#citation-can-be-lighter-than-a-record|how heavy a following is]].
 6. **If the rule expired, it would be overruled.** Were the platform to adopt a streaming
    protocol that makes cursors obsolete, the holding would be **overruled** and superseded —
    and, because activation put it in `AGENTS.md`, the change has a concrete surface to
@@ -199,7 +201,18 @@ full policy is the [[agent-reasoning-loop|agent reasoning loop]]:
 3. Extract their holdings.
 4. Evaluate each holding's [[context-matching|applicability conditions]].
 5. Apply matching holdings — [[following]] them, and recording the citation.
-6. Derive a *new* decision only when none applies, or one must be [[overruling|overruled]].
+6. When none applies — or one must be set aside or overruled — **propose it for human
+   ratification** rather than minting it autonomously; the agent, a human, or both may draft
+   it, but reviewers confer its authority. See [[escalation-and-oversight]].
+
+Holdings are not the *only* thing in that context. Most organizations already codify a body of
+standing rules — security policies, engineering standards, platform conventions — and put them
+in front of agents through `AGENTS.md` and similar always-loaded instructions. Stare decisis
+adds a **precedent layer beside that codified layer; it does not replace it.** An agent reasons
+over both: it applies the standing policies and standards it is given *and* the [[holding|holdings]]
+it retrieves. The two are complementary — codified rules state what is *required*, while
+decision records carry the accumulated judgment those rules leave unwritten: the *why* behind a
+class of choices. See [[holding-activation]] and [[policy-vs-directive]].
 
 Making the holding **explicit** is what unlocks this, and three benefits follow directly:
 
@@ -239,11 +252,14 @@ not. See [[reasoning-quality-trend]].
   a *distinguished* one is reviewable. Building consistency therefore means recording more
   decisions, in tension with the discipline of recording only what's worth it. See
   [[precedent-coverage]] and [[decision-triage]].
-- **Authority is self-asserted.** The difference from law is not *who writes the holding* —
-  a judge authors an opinion just as an engineer authors a record. It is that the judge is a
-  neutral party ruling after adversarial argument, subject to appeal. An engineering holding
-  has no opposing counsel and no appellate check, so it carries only the weight its author
-  and reviewers give it.
+- **Authority comes from ratification, not authorship.** A record is *drafted* — by a human,
+  an agent, or the two together — but it becomes the team's decision only when the right
+  reviewers **ratify** it; the drafter never holds the authority, the approval does. So a
+  rule's weight tracks *who ratified it*, not who wrote it — an architecture board's ruling
+  binds harder than one two teammates waved through ([[binding-vs-persuasive-precedent]]). The
+  honest limit is narrower than "no process": reviewers are colleagues rather than neutral
+  parties and there is no appellate check, so a ratified holding is only ever as strong as the
+  review standing behind it.
 - **Application is still a reasoning act.** Deciding *"does this holding apply here?"* is
   itself a judgment the same fallible model makes. Holdings *reduce* the failure mode; they
   do not eliminate it. Whether a holdings-anchored agent measurably out-reasons the same

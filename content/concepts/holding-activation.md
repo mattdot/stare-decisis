@@ -15,7 +15,11 @@ it**.
 
 The practiced mechanism is the repository's `AGENTS.md`: the holdings — or links to the
 [[decision-record|records]] that carry them — are written into the always-loaded
-instructions. Two complementary uses follow:
+instructions. That file is usually **already** home to the organization's codified rules —
+policies, engineering standards, platform conventions — so activating a holding places it
+*alongside* them. The agent then reads both layers at once and is not reasoning from decision
+records alone: it has the standing [[policy-vs-directive|policies and standards]] and the
+retrieved precedent in the same context. Two complementary uses follow:
 
 - **Authoring.** A coding agent sees the relevant holdings in context and writes artifacts
   that conform to them from the start.
